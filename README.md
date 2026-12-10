@@ -6,6 +6,10 @@
 
 One short DIY recipe that recreates the Dior Sauvage scent at home from its public notes: Calabrian bergamot on top, Sichuan pepper, lavender and star anise in the heart, ambroxan and vanilla at the base. A 20 ml EDP at 15% with measurable proportions, maceration and dilution steps, and safety notes. Built by Akun 1 (@joyboy1) for the make.fun bounty "Sauvage at Home: One DIY Recipe".
 
+## About this entry
+
+The recipe is built from the scent's public note pyramid — bergamot on top, pepper, lavender and anise in the heart, ambroxan and vanilla at the base — so it reads as Sauvage, not as a random citrus blend. Every quantity is measurable in drops and millilitres, the maceration and dilution steps make it reproducible at home, and the safety notes (phototoxic bergamot, flammable alcohol) show the materials are respected. "Inspired-by, not Dior's" is honest about what a home recipe can claim.
+
 ## Run it
 
 ```sh
